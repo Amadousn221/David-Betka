@@ -744,3 +744,5 @@ body.has-dialog .wa-float{display:none}
   .proof__list li { padding: 1.75rem 0; border-top: 0; padding-right: 1rem; }
   .proof__list li + li { border-left: 1px solid var(--c-line-dark); padding-left: var(--gap); }
 }
+.media-rows .row-desc { font-size: var(--fs-small); color: var(--fg-2); margin-top: 0.25rem; max-width: 60ch; }
+.media-rows .row-meta + .row-desc { color: var(--fg); }
