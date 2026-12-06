@@ -1,0 +1,47 @@
+# David Betka — configuration Apache (hébergement Hostinger)
+
+DirectoryIndex index.html
+Options -Indexes
+
+# --- Fichiers internes jamais servis au public ---
+RedirectMatch 404 ^/(docs|content)(/|$)
+RedirectMatch 404 /\.(git|gitignore|gitattributes)
+RedirectMatch 404 ^/(README\.md|\.htaccess)$
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # --- HTTPS ---
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+  # --- Anciennes catégories de vidéos ---
+  RewriteRule ^video-category/court-metrage/?$ /videos/?type=film [R=301,L,QSD]
+  RewriteRule ^video-category/spectacles/?$ /videos/?type=spectacle [R=301,L,QSD]
+  RewriteRule ^video-category/passages-tv/?$ /videos/?type=tv [R=301,L,QSD]
+
+  # --- Ancienne version anglaise (TranslatePress) : renvoyée vers la version française ---
+  RewriteRule ^en(/.*)?$ / [R=301,L]
+</IfModule>
+
+# --- Compression et cache ---
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# --- En-têtes de sécurité de base ---
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
