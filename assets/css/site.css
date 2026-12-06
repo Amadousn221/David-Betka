@@ -746,3 +746,10 @@ body.has-dialog .wa-float{display:none}
 }
 .media-rows .row-desc { font-size: var(--fs-small); color: var(--fg-2); margin-top: 0.25rem; max-width: 60ch; }
 .media-rows .row-meta + .row-desc { color: var(--fg); }
+
+/* Parcours (accueil) : la photo prend la hauteur du texte (ordinateur) */
+@media (min-width: 900px) {
+  #parcours .split { align-items: stretch; }
+  #parcours .split__media { aspect-ratio: auto; min-height: 22rem; }
+  #parcours .split__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; }
+}
