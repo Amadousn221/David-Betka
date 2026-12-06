@@ -726,3 +726,21 @@ body.has-dialog .wa-float{display:none}
 .legal__date { margin-top: 2.5rem; color: var(--fg-2, var(--c-on-light-2)); font-size: var(--fs-small); }
 .legal mark { background: #fff3b0; padding: 0 0.2em; }
 .site-footer__legal a { text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* ---------- Bande de repères sous le hero ---------- */
+.proof { background: var(--c-surface); color: var(--c-on-dark); border-bottom: 1px solid var(--c-line-dark); }
+.proof__list { display: grid; grid-template-columns: 1fr; }
+.proof__list li { display: flex; gap: 1rem; align-items: flex-start; padding: 1.25rem 0; border-top: 1px solid var(--c-line-dark); }
+.proof__list li:first-child { border-top: 0; }
+.proof__icon { flex: none; color: var(--c-accent); margin-top: 0.15rem; }
+.proof__figure { display: block; font-family: var(--f-title); font-size: clamp(1.125rem, 0.95rem + 0.65vw, 1.5rem); font-weight: 700; line-height: 1.15; color: var(--c-on-dark); }
+.proof__label { display: block; margin-top: 0.35rem; font-size: var(--fs-small); line-height: 1.45; color: var(--c-on-dark-2); }
+@media (min-width: 640px) {
+  .proof__list { grid-template-columns: 1fr 1fr; column-gap: var(--gap); }
+  .proof__list li:nth-child(2) { border-top: 0; }
+}
+@media (min-width: 1024px) {
+  .proof__list { grid-template-columns: repeat(4, 1fr); }
+  .proof__list li { padding: 1.75rem 0; border-top: 0; padding-right: 1rem; }
+  .proof__list li + li { border-left: 1px solid var(--c-line-dark); padding-left: var(--gap); }
+}
