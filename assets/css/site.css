@@ -775,3 +775,14 @@ body.has-dialog .wa-float{display:none}
 .footer-col .social { margin: -0.5rem 0 0 -0.75rem; }
 @media (min-width: 640px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1000px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 3rem; } }
+
+/* Pied de page : tout en blanc, icônes alignées */
+.footer-grid, .footer-grid a, .footer-grid .footer-title, .footer-grid .footer-text, .footer-grid .footer-pending, .footer-grid small, .site-footer__bottom, .site-footer__bottom a { color: #fff; }
+.footer-grid .footer-pending { opacity: 1; }
+.footer-grid small { opacity: 0.75; }
+.footer-social { list-style: none; margin: 0; padding: 0; }
+.footer-social a, .footer-social .footer-pending { gap: 0.75rem; }
+.footer-social svg { display: block; width: 1.25rem; height: 1.25rem; min-width: 1.25rem; fill: #fff; }
+.footer-social svg[fill="none"] { fill: none; stroke: #fff; }
+.footer-social svg path { fill: #fff; }
+.footer-social svg[fill="none"] path { fill: none; }

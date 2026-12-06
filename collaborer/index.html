@@ -30,7 +30,7 @@
   <link rel="preload" href="../assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/css/tokens.css">
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261206">
 
 </head>
 <body>
@@ -118,8 +118,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <section class="footer-col" aria-labelledby="f-apropos">
-          <h2 class="footer-title" id="f-apropos">À propos</h2>
+        <section class="footer-col" aria-label="À propos">
           <a class="brand" href="../" aria-label="David Betka, accueil"><img src="../assets/images/logo-david-betka.png" width="650" height="119" alt="David Betka"></a>
           <p class="footer-text">David Betka, acteur, comédien, réalisateur et scénariste, basé à Paris. Sur scène puis derrière la caméra, il présente ici ses films, ses spectacles et ses interviews.</p>
         </section>
@@ -130,20 +129,20 @@
             <li><a href="../parcours/">Parcours</a></li>
             <li><a href="../videos/">Vidéos</a></li>
             <li><a href="../evenements/">Événements</a></li>
-            <li><a href="../collaborer/" aria-current="page">Collaborer</a></li>
-            <li><a href="../contact/">Contact</a></li>
           </ul>
         </nav>
         <nav class="footer-col footer-nav" aria-labelledby="f-marque">
           <h2 class="footer-title" id="f-marque">Informations</h2>
           <ul>
-            <li><span class="footer-pending">Mentions légales <small>(bientôt)</small></span></li>
-            <li><span class="footer-pending">Politique de confidentialité <small>(bientôt)</small></span></li>
+            <li><a href="../collaborer/" aria-current="page">Collaborer</a></li>
+            <li><a href="../contact/">Contact</a></li>
+            <li><a href="../mentions-legales/">Mentions légales</a></li>
+            <li><a href="../confidentialite/">Politique de confidentialité</a></li>
           </ul>
         </nav>
         <section class="footer-col" aria-labelledby="f-reseaux">
           <h2 class="footer-title" id="f-reseaux">Réseaux sociaux</h2>
-          <ul class="social" aria-label="Réseaux sociaux"><li><span class="social__pending" role="img" aria-label="Facebook (lien à venir)" data-pending><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.45 18.63.07 12 .07S0 5.45 0 12.07c0 5.99 4.39 10.95 10.13 11.85v-8.39H7.08v-3.47h3.05V9.43c0-3.01 1.79-4.67 4.53-4.67 1.31 0 2.69.23 2.69.23v2.95h-1.52c-1.49 0-1.96.93-1.96 1.87v2.25h3.33l-.53 3.47h-2.8v8.39C19.61 23.03 24 18.06 24 12.07z"/></svg></span></li><li><span class="social__pending" role="img" aria-label="Instagram (lien à venir)" data-pending><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></span></li><li><span class="social__pending" role="img" aria-label="Snapchat (lien à venir)" data-pending><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c3 0 5 2.2 5 5v2.2c.5.3 1.2.5 2 .6.4.1.5.6.1.8-.6.3-1 .5-1.1.9 0 .2.1.4.3.7.7 1.1 1.7 1.9 2.9 2.2.4.1.4.6.1.8-.7.4-1.5.6-2.3.7-.1.3-.2.6-.3.8-.1.3-.4.4-.7.4-.6 0-1.2-.2-1.9-.2-1 0-1.4.5-2.3 1.2-.6.4-1.1.6-1.7.6s-1.1-.2-1.7-.6c-.9-.7-1.3-1.2-2.3-1.2-.7 0-1.3.2-1.9.2-.3 0-.6-.1-.7-.4-.1-.2-.2-.5-.3-.8-.8-.1-1.6-.3-2.3-.7-.3-.2-.3-.7.1-.8 1.2-.3 2.2-1.1 2.9-2.2.2-.3.3-.5.3-.7-.1-.4-.5-.6-1.1-.9-.4-.2-.3-.7.1-.8.8-.1 1.5-.3 2-.6V7c0-2.8 2-5 5-5z"/></svg></span></li><li><span class="social__pending" role="img" aria-label="TikTok (lien à venir)" data-pending><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span></li><li><a href="https://www.youtube.com/@davidbetka6544" target="_blank" rel="noopener" aria-label="YouTube (nouvel onglet)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a2.9 2.9 0 0 0-2-2C19.2 4.7 12 4.7 12 4.7s-7.2 0-9 .5a2.9 2.9 0 0 0-2 2C.5 9 .5 12 .5 12s0 3 .5 4.8a2.9 2.9 0 0 0 2 2c1.8.5 9 .5 9 .5s7.2 0 9-.5a2.9 2.9 0 0 0 2-2c.5-1.8.5-4.8.5-4.8s0-3-.5-4.8zM9.8 15.1V8.9l5.4 3.1-5.4 3.1z"/></svg></a></li></ul>
+          <ul class="footer-social" aria-label="Réseaux sociaux"><li><span class="footer-pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.45 18.63.07 12 .07S0 5.45 0 12.07c0 5.99 4.39 10.95 10.13 11.85v-8.39H7.08v-3.47h3.05V9.43c0-3.01 1.79-4.67 4.53-4.67 1.31 0 2.69.23 2.69.23v2.95h-1.52c-1.49 0-1.96.93-1.96 1.87v2.25h3.33l-.53 3.47h-2.8v8.39C19.61 23.03 24 18.06 24 12.07z"/></svg><span>Facebook</span></span></li><li><span class="footer-pending"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></span></li><li><span class="footer-pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c3 0 5 2.2 5 5v2.2c.5.3 1.2.5 2 .6.4.1.5.6.1.8-.6.3-1 .5-1.1.9 0 .2.1.4.3.7.7 1.1 1.7 1.9 2.9 2.2.4.1.4.6.1.8-.7.4-1.5.6-2.3.7-.1.3-.2.6-.3.8-.1.3-.4.4-.7.4-.6 0-1.2-.2-1.9-.2-1 0-1.4.5-2.3 1.2-.6.4-1.1.6-1.7.6s-1.1-.2-1.7-.6c-.9-.7-1.3-1.2-2.3-1.2-.7 0-1.3.2-1.9.2-.3 0-.6-.1-.7-.4-.1-.2-.2-.5-.3-.8-.8-.1-1.6-.3-2.3-.7-.3-.2-.3-.7.1-.8 1.2-.3 2.2-1.1 2.9-2.2.2-.3.3-.5.3-.7-.1-.4-.5-.6-1.1-.9-.4-.2-.3-.7.1-.8.8-.1 1.5-.3 2-.6V7c0-2.8 2-5 5-5z"/></svg><span>Snapchat</span></span></li><li><span class="footer-pending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span>TikTok</span></span></li><li><a href="https://www.youtube.com/@davidbetka6544" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a2.9 2.9 0 0 0-2-2C19.2 4.7 12 4.7 12 4.7s-7.2 0-9 .5a2.9 2.9 0 0 0-2 2C.5 9 .5 12 .5 12s0 3 .5 4.8a2.9 2.9 0 0 0 2 2c1.8.5 9 .5 9 .5s7.2 0 9-.5a2.9 2.9 0 0 0 2-2c.5-1.8.5-4.8.5-4.8s0-3-.5-4.8zM9.8 15.1V8.9l5.4 3.1-5.4 3.1z"/></svg><span>YouTube<span class="visually-hidden"> (nouvel onglet)</span></span></a></li></ul>
         </section>
       </div>
       <div class="site-footer__bottom">
