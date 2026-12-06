@@ -759,10 +759,6 @@ body.has-dialog .wa-float{display:none}
 .section--dark .surtitle { color: var(--c-accent); }
 .split h2 { margin-top: 0; }
 
-/* Pied de page : e-mail et YouTube sur la ligne du copyright */
 .site-footer__bottom { align-items: center; }
-.footer-contact { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
-.footer-contact a { display: inline-flex; align-items: center; min-height: var(--tap); color: var(--c-on-dark); text-decoration: none; }
-.footer-contact a:hover { text-decoration: underline; text-decoration-color: var(--c-accent); text-underline-offset: 0.3em; text-decoration-thickness: 2px; }
 .surtitle { display: flex; align-items: center; gap: 0.5rem; }
 .surtitle__icon { flex: none; }
