@@ -21,8 +21,9 @@
   --c-bg: #111111;            /* fond principal, charbon */
   --c-surface: #1d1d1d;       /* surface secondaire sombre */
   --c-ivory: #f3f0e9;         /* sections de lecture */
-  --c-accent: #c9252c;        /* actions et états actifs */
-  --c-accent-strong: #a81e24; /* survol du bouton principal */
+  --c-accent: #ff0000;        /* rouge du logo : actions et états actifs */
+  --c-accent-strong: #d60000; /* survol du bouton principal */
+  --c-accent-text: #d40000;   /* rouge du logo, assombri pour le petit texte sur fond clair (contraste 4,5:1) */
 
   --c-on-dark: #f3f0e9;
   --c-on-dark-2: #b9b5af;
