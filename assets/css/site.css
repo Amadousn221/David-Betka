@@ -762,3 +762,16 @@ body.has-dialog .wa-float{display:none}
 .site-footer__bottom { align-items: center; }
 .surtitle { display: flex; align-items: center; gap: 0.5rem; }
 .surtitle__icon { flex: none; }
+
+/* ---------- Pied de page 1 × 4 ---------- */
+.footer-grid { display: grid; gap: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--c-line-dark); }
+.footer-title { font-family: var(--font-body, inherit); font-size: var(--fs-small); font-weight: 700; letter-spacing: 0; color: var(--c-on-dark); margin: 0 0 0.75rem; }
+.footer-col .brand { display: inline-block; margin-bottom: 0.75rem; }
+.footer-text { max-width: 32ch; margin: 0; }
+.footer-col .footer-nav ul, .footer-col.footer-nav ul { display: block; }
+.footer-col.footer-nav li { margin: 0; }
+.footer-pending { display: inline-flex; align-items: center; min-height: var(--tap); opacity: 0.6; }
+.footer-pending small { margin-left: 0.4em; font-size: 0.85em; }
+.footer-col .social { margin: -0.5rem 0 0 -0.75rem; }
+@media (min-width: 640px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 3rem; } }
