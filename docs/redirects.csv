@@ -1,0 +1,26 @@
+ancienne_url,nouvelle_url,statut,note
+/,/,conservée,Accueil reconstruit
+/parcours/,/parcours/,conservée,Page reconstruite
+/evenements/,/evenements/,conservée,Page reconstruite
+/contact/,/contact/,conservée,Page reconstruite (l'ancien lien /contact sans barre finale doit rediriger en 301 vers /contact/)
+/collaborer/,/collaborer/,nouvelle,Aucune redirection nécessaire
+/videos/,/videos/,conservée,Catalogue reconstruit
+/video-category/court-metrage/,/videos/?type=film,301 à configurer,Catégorie de l'ancien site
+/video-category/spectacles/,/videos/?type=spectacle,301 à configurer,Catégorie de l'ancien site
+/video-category/passages-tv/,/videos/?type=tv,301 à configurer,Catégorie de l'ancien site
+/video/le-combat/,/video/le-combat/,conservée,Fiche
+/video/lamour-au-bout-du-monde/,/video/lamour-au-bout-du-monde/,conservée,Fiche
+/video/les-enfants-de-la-rue/,/video/les-enfants-de-la-rue/,conservée,Fiche
+/video/tresor-bleu/,/video/tresor-bleu/,conservée,Fiche
+/video/baba-lespoir-dans-la-quete-des-origines/,/video/baba-lespoir-dans-la-quete-des-origines/,conservée,Fiche
+/video/david-et-gino-sur-scene-au-theatre-du-gymnase/,/video/david-et-gino-sur-scene-au-theatre-du-gymnase/,conservée,Fiche
+/video/david-et-gino-zenith-de-paris-extrait/,/video/david-et-gino-zenith-de-paris-extrait/,conservée,Fiche
+/video/passage-tele-conakry/,/video/passage-tele-conakry/,conservée,Fiche (Espace tv, Conakry)
+/video/passage-tv-de-david-betka-dans-lemission-jawara-tunisie/,/video/passage-tv-de-david-betka-dans-lemission-jawara-tunisie/,conservée,Fiche (Jawara tv, mai 2024 : correspondance par durée 2:27/2:28)
+/video/presentation-du-spectacle-colocation-en-direct-sur-jawhara-fm-tv/,/video/presentation-du-spectacle-colocation-en-direct-sur-jawhara-fm-tv/,conservée,Fiche (Jawara tv, mai 2023 : correspondance par durée 5:02/5:03)
+/video/les-enfants-de-la-rue-presente-sur-2stv-dans-lemission-itv/,/video/les-enfants-de-la-rue-presente-sur-2stv-dans-lemission-itv/,conservée,Fiche (2STV : correspondance par durée 2:56/2:57)
+/video/david-betka-presente-lamour-au-bout-du-monde-sur-itv-dmedia/,/video/david-betka-presente-lamour-au-bout-du-monde-sur-itv-dmedia/,conservée,Fiche rattachée à Sen tv (correspondance probable, à vérifier)
+/video/david-betka-presente-les-enfants-de-la-rue-sur-tvm-a-madagascar/,/video/david-betka-presente-les-enfants-de-la-rue-sur-tvm-a-madagascar/,conservée,Fiche (TVM : correspondance par durée 3:15/3:21)
+/video/notre-belle-planete/,/video/notre-belle-planete/,nouvelle,Pas de fiche sur l'ancien site
+/video/interview-radio-tv-jupiter-diego-suarez/,/video/interview-radio-tv-jupiter-diego-suarez/,nouvelle,Pas de fiche sur l'ancien site
+/en/...,(à décider),hors périmètre,Version anglaise TranslatePress de l'ancien site : à rediriger vers la version française ou à recréer

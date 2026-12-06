@@ -1,0 +1,42 @@
+{
+  "consulte_le": "2026-12-06",
+  "perimetre": "Accueil (étape 1, version éditoriale enrichie). Autres pages et fiches : à venir.",
+  "sources": [
+    { "id": "site-home", "url": "https://davidbetka.com/", "usage": "Biographie, mission, associations, coordonnées" },
+    { "id": "site-parcours", "url": "https://davidbetka.com/parcours/", "usage": "Galerie « Regards en coulisses »" },
+    { "id": "site-evenements", "url": "https://davidbetka.com/evenements/", "usage": "Affiches et intitulés des archives, mention de Colocation à Sousse" },
+    { "id": "site-fiches-en", "url": "https://davidbetka.com/en/video/<ancien-slug>/", "usage": "Synopsis et crédits (en anglais) : les fiches FR bouclent en redirection" },
+    { "id": "yt-chaine", "url": "https://www.youtube.com/@davidbetka6544/videos", "usage": "Liste des 15 vidéos, titres, durées, dates de mise en ligne, description de la chaîne (mention « mon association « à travers les frontières »)" },
+    { "id": "yt-capture", "url": "youtube.png (capture fournie)", "usage": "Recoupement des 15 vidéos, durées et vignettes" },
+    { "id": "yt-watch", "url": "https://www.youtube.com/watch?v=<id>", "usage": "Description de chaque vidéo, date de mise en ligne (publishDate), disponibilité" }
+  ],
+  "faits_utilises_accueil": [
+    { "section": "Parcours", "fait": "Né à Thiais ; voyage humanitaire en Mauritanie à 14 ans ; entreprise de BTP à 18 ans ; perte de ses deux figures paternelles ; se consacre à l'art", "source": "site-home", "statut": "déclaré par le site, non corroboré ailleurs" },
+    { "section": "Parcours", "fait": "Cours Florent en 2012 (jeu d'acteur, écriture)", "source": "site-home", "statut": "site officiel" },
+    { "section": "Parcours / Sur scène", "fait": "One man show puis duo comique avant le cinéma", "source": "yt-watch (-aZNqslfGYc, description : « après vous avoir fait vibrer en one man show et duo comique, je me lance dans le cinéma »)", "statut": "vérifié (description de la vidéo, voix de la chaîne)" },
+    { "section": "Parcours", "fait": "Six films en ligne entre déc. 2021 (L'Amour au bout du monde) et juil. 2025 (Notre Belle Planète, « 6 éme film »)", "source": "yt-watch (publishDate 2021-12-19 et 2025-07-17 ; description NBP)", "statut": "vérifié (dates de mise en ligne, pas de réalisation)" },
+    { "section": "Parcours", "fait": "Avril 2017 : David & Gino au Zénith de Paris", "source": "yt-chaine (titre), site-evenements (affiche 29 avril 2017)", "statut": "vérifié par deux sources" },
+    { "section": "Films", "fait": "Notre Belle Planète : 7 min 49 ; description : vérité ignorée, lente destruction de la planète par nos actions", "source": "yt-watch (D4GH_8ODH7Q), yt-capture", "statut": "vérifié" },
+    { "section": "Films", "fait": "Le Combat : 13 min 27, en ligne janv. 2022 ; boxeur sorti d'un hôpital psychiatrique ; scénario et réalisation David Betka ; tourné en France", "source": "yt-watch (-aZNqslfGYc), site-fiches-en", "statut": "vérifié ; le site date l'écriture de 2021" },
+    { "section": "Films", "fait": "Trés'Or Bleu : 8 min 26 ; 2022 ; Alan, valeur de l'eau, voyage en Afrique ; scénario David Betka ; postproduction David Betka et Selfy Prod", "source": "site (fiche FR), yt-watch (A6juySNEIxM : mise en ligne juin 2022)", "statut": "vérifié, dates concordantes" },
+    { "section": "Films", "fait": "L'Amour au bout du monde : 18 min, déc. 2021 ; Didier, France puis Sénégal", "source": "yt-watch (NOPgJHkZ088), site-fiches-en", "statut": "vérifié" },
+    { "section": "Films", "fait": "Les Enfants de la rue : 17 min 52 ; Ismaël et Adama", "source": "yt-capture, site catalogue et fiche /en/", "statut": "vérifié ; date de mise en ligne non lisible (vidéo à connexion requise côté serveur)" },
+    { "section": "Films", "fait": "Baba : 3 min 01, en ligne nov. 2024 ; dialecte tunisien ; Youssef, racines tunisiennes", "source": "yt-watch (GMIK70pNGIw : « court métrage en arabe Tunisien »), site-fiches-en", "statut": "vérifié" },
+    { "section": "Sur scène", "fait": "Extrait Théâtre du Gymnase, Le Démonte Tour, 4 min 05, « mai 2014 » dans le titre", "source": "yt-chaine, yt-capture", "statut": "date du titre YouTube ; la fiche du site indique 2024 (contradiction non tranchée, la date du titre est attribuée comme telle)" },
+    { "section": "Sur scène", "fait": "Extrait Zénith de Paris, avril 2017, 4 min 36 ; intégration refusée", "source": "yt-chaine, test d'intégration", "statut": "lien externe vers YouTube uniquement" },
+    { "section": "À l'antenne", "fait": "Sept interviews : Dakar (2), Conakry, Sousse (2), Antananarivo, Diego Suarez ; mai 2022 à mai 2025 (titres) ; durées de la capture", "source": "yt-chaine, yt-capture", "statut": "lieux et mois tirés des titres ; transcriptions inaccessibles, contenu des échanges non rapporté" },
+    { "section": "À l'antenne", "fait": "Jawara tv, mai 2023 : affiche de Colocation (écriture et mise en scène David Betka, samedi 20 mai, Théâtre de Sousse)", "source": "vignette de la vidéo (texte de l'affiche), site-evenements (« Colocation – Comédie théâtrale le 20 mai au Théâtre de Sousse »)", "statut": "affiche lue sur la vignette ; année 2023 rapprochée du titre de l'interview, non écrite sur l'affiche" },
+    { "section": "Transmission", "fait": "Mission « Créer, transmettre, éveiller les consciences » ; Humour pour Tous ; objectif d'offrir une scène à celles et ceux qu'on entend peu", "source": "site-home", "statut": "texte du site, non attribué comme citation" },
+    { "section": "Transmission", "fait": "À Travers les Frontières : « mon association » ; page HelloAsso", "source": "yt-chaine (description et lien du profil)", "statut": "lien repris de la chaîne ; page non ouverte (contrôle anti-robot HelloAsso)" },
+    { "section": "Archives", "fait": "Bourg-la-Reine 15 fév. 2024, Orly 16 fév. 2024 ; tournée avril (Denain, Fourmies, Saint-Vit, Argentan) ; tournée Ollioules, Trets, Clermont-l'Hérault, La Garde, Saint-Saulge", "source": "site-evenements (affiches)", "statut": "années du site actuel ; 2023 non écrit sur les affiches" },
+    { "section": "Contact", "fait": "contact@davidbetka.com ; +33 6 61 27 06 49 ; Paris, France ; YouTube @davidbetka6544", "source": "site-home", "statut": "publié sur le site" }
+  ],
+  "recherches_complementaires": "Deux recherches web le 6 déc. 2026 sur David Betka, David & Gino, Cours Florent, Humour pour Tous et À Travers les Frontières : aucun résultat concernant l'artiste. Aucun fait externe ajouté.",
+  "ecartes": [
+    { "element": "Chiffres d'impact (1 500 formés, +10 000 spectateurs, 6 courts-métrages)", "raison": "Déclarés, non corroborés" },
+    { "element": "Contenu des interviews", "raison": "Transcriptions automatiques existantes mais non téléchargeables ; titres et vignettes insuffisants pour déduire le propos" },
+    { "element": "Lien Facebook du site actuel (profil « calvin.demontes »)", "raison": "Sans rapport apparent ; à confirmer" },
+    { "element": "Projection Notre Belle Planète à Chevilly-Larue, 5 avril à 17 h", "raison": "Année non indiquée sur l'affiche ; non reprise" },
+    { "element": "Durées du catalogue du site actuel (2:30, 2:27, 9:15…)", "raison": "Contredites par YouTube ; durées de la chaîne utilisées" }
+  ]
+}

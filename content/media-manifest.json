@@ -1,0 +1,35 @@
+{
+  "consulte_le": "2026-12-06",
+  "note": "Originaux téléchargés depuis davidbetka.com/wp-content/uploads et i.ytimg.com ; copies locales en WebP. Aucune capture d'écran, aucune image VOM utilisée.",
+  "images": [
+    { "local": "hero-scene-*.webp, og-david-betka.jpg", "origine": "davidbetka.com/wp-content/uploads/2025/04/David-Betka-scaled.jpg", "usage": "Hero, aperçu social", "alt": "David Betka sur scène, micro-casque, devant un projecteur bleu" },
+    { "local": "scene-public-*.webp", "origine": ".../2025/05/7.png", "usage": "Parcours", "alt": "Scène de spectacle, face au public" },
+    { "local": "scene-transmission-*.webp", "origine": ".../2025/05/6.png", "usage": "Transmission", "alt": "Photographie de scène : un homme coiffé d'un bonnet blanc, assis, tient une canne" },
+    { "local": "yt-notre-belle-planete-*.webp", "origine": "https://i.ytimg.com/vi/D4GH_8ODH7Q/maxresdefault.jpg", "usage": "Film principal", "statut": "miniature YouTube réelle, 1280x720" },
+    { "local": "yt-le-combat-480.webp", "origine": "https://i.ytimg.com/vi/-aZNqslfGYc/hqdefault.jpg", "usage": "Film secondaire", "statut": "miniature YouTube réelle ; seule version disponible en 480x360 (bandes noires rognées) : plus douce que les autres" },
+    { "local": "yt-tresor-bleu-*.webp", "origine": "https://i.ytimg.com/vi/A6juySNEIxM/maxresdefault.jpg", "usage": "Film secondaire", "statut": "miniature YouTube réelle, 1280x720" },
+    { "local": "yt-gymnase-*.webp", "origine": "https://i.ytimg.com/vi/s02eLfGm4a0/maxresdefault.jpg", "usage": "Sur scène", "statut": "miniature YouTube réelle, 1280x720" },
+    { "local": "yt-jawara-2023-640.webp", "origine": "https://i.ytimg.com/vi/sl0zk3AS-LU/sddefault.jpg", "usage": "Interview à l'antenne", "statut": "miniature YouTube réelle, 640x480 rognée en 16:9" },
+    { "local": "archive-*.webp", "origine": ".../2025/05/Projection-les-enfants-de-la-rue.jpg ; .../2025/05/484523884_…jpg ; .../2025/04/Tournee-francaise.jpg", "usage": "Archives" },
+    { "local": "galerie-*.webp", "origine": ".../2021/06, 2021/07, 2025/05 (Regards en coulisses)", "usage": "Coulisses ; légendes « image du film » déduites des galeries des fiches" },
+    { "local": "logo-david-betka.png, favicon-*.png", "origine": ".../2020/10/logo-david-betka-1.png", "usage": "En-tête, pied de page, favicon" }
+  ],
+  "videos": [
+    { "id": "D4GH_8ODH7Q", "titre": "Film notre belle planète", "duree": "7:49", "mise_en_ligne": "2025-07-17", "lecteur": "OK" },
+    { "id": "-aZNqslfGYc", "titre": "Film le combat", "duree": "13:27", "mise_en_ligne": "2022-01-23", "lecteur": "OK" },
+    { "id": "A6juySNEIxM", "titre": "Film Trés'Or Bleu", "duree": "8:26", "mise_en_ligne": "2022-06-25", "lecteur": "OK" },
+    { "id": "NOPgJHkZ088", "titre": "Film l' amour au bout du monde", "duree": "18:00", "mise_en_ligne": "2021-12-19", "lecteur": "OK" },
+    { "id": "-JbMxf11SmU", "titre": "Film les enfants de la rue", "duree": "17:52", "mise_en_ligne": "non lisible", "lecteur": "OK dans l'intégration (la page de lecture exige une connexion pour un client serveur)" },
+    { "id": "GMIK70pNGIw", "titre": "Film Baba", "duree": "3:01", "mise_en_ligne": "2024-11-06", "lecteur": "OK" },
+    { "id": "s02eLfGm4a0", "titre": "Extrait spectacle David&Gino, Gymnase (mai 2014 dans le titre)", "duree": "4:05", "mise_en_ligne": "2025-05-23", "lecteur": "OK" },
+    { "id": "9RMGvIt-q6k", "titre": "Extrait David&Gino, Zénith de Paris (avril 2017 dans le titre)", "duree": "4:36", "mise_en_ligne": "2025-05-23", "lecteur": "REFUSÉ : « Cette vidéo n'est pas disponible » en intégration ; lien YouTube externe" },
+    { "id": "sl0zk3AS-LU", "titre": "Interview Jawara tv, Sousse (mai 2023)", "duree": "5:03", "mise_en_ligne": "2025-05-28", "lecteur": "OK" },
+    { "id": "9-Y2DVHp01Y", "titre": "Interview Sen tv, Dakar (mai 2022)", "duree": "3:16", "mise_en_ligne": "2025-05-28", "lecteur": "OK" },
+    { "id": "Iii6Hpf23hc", "titre": "Interview 2STV, Dakar (mai 2022)", "duree": "2:57", "mise_en_ligne": "2025-05-28", "lecteur": "OK" },
+    { "id": "PF5oPrz7hs8", "titre": "Interview Espace tv, Conakry (juin 2023)", "duree": "2:31", "mise_en_ligne": "2025-05-23", "lecteur": "OK" },
+    { "id": "dwqBatW-a4s", "titre": "Interview Jawara tv, Sousse (mai 2024)", "duree": "2:28", "mise_en_ligne": "2025-05-23", "lecteur": "OK" },
+    { "id": "lSpMYiFbo3k", "titre": "Passage TVM, Antananarivo (mai 2024)", "duree": "3:21", "mise_en_ligne": "2025-05-28", "lecteur": "OK" },
+    { "id": "jmrr179do_U", "titre": "Interview radio tv Jupiter, Diego Suarez (mai 2025)", "duree": "3:22", "mise_en_ligne": "2025-06-26", "lecteur": "OK" }
+  ],
+  "methode_lecteur": "Chaque identifiant a été chargé dans un iframe youtube-nocookie depuis la page locale (origine 127.0.0.1) et contrôlé à l'écran le 2026-12-06 : 14 lecteurs affichent le bouton de lecture, 1 affiche une erreur. La lecture de bout en bout (son, image) n'a pas été constatée."
+}
