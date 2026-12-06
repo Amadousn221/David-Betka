@@ -753,3 +753,8 @@ body.has-dialog .wa-float{display:none}
   #parcours .split__media { aspect-ratio: auto; min-height: 22rem; }
   #parcours .split__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; }
 }
+
+/* Surtitre au-dessus d'un titre de section */
+.surtitle { font-size: 1.0625rem; font-weight: 700; color: var(--c-accent-text); margin-bottom: 0.6rem; }
+.section--dark .surtitle { color: var(--c-accent); }
+.split h2 { margin-top: 0; }
