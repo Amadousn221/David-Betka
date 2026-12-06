@@ -1,0 +1,32 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/video-category/court-metrage/", "destination": "/videos/?type=film", "permanent": true },
+    { "source": "/video-category/spectacles/", "destination": "/videos/?type=spectacle", "permanent": true },
+    { "source": "/video-category/passages-tv/", "destination": "/videos/?type=tv", "permanent": true },
+    { "source": "/en/", "destination": "/", "permanent": true },
+    { "source": "/en/:path*", "destination": "/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/docs/:path*", "destination": "/_bloque_404" },
+    { "source": "/content/:path*", "destination": "/_bloque_404" },
+    { "source": "/README.md", "destination": "/_bloque_404" },
+    { "source": "/.htaccess", "destination": "/_bloque_404" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}
