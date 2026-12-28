@@ -13,17 +13,15 @@
   dialog.innerHTML =
     '<div class="media-dialog__bar">' +
       '<p class="media-dialog__title" id="media-dialog-title"></p>' +
-      '<button type="button" class="media-dialog__close" data-close>Fermer<span class="visually-hidden"> la vidéo</span></button>' +
+      '<button type="button" class="media-dialog__close" data-close aria-label="Fermer la vidéo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>' +
     '</div>' +
-    '<div class="media-dialog__frame"></div>' +
-    '<p class="media-dialog__fallback">Si la vidéo ne se charge pas, <a target="_blank" rel="noopener" data-fallback>ouvrez-la sur YouTube</a>.</p>';
+    '<div class="media-dialog__frame"></div>';
   document.body.appendChild(dialog);
 
   if (typeof dialog.showModal !== "function") return; /* anciens navigateurs : le lien YouTube reste actif */
 
   var frame = dialog.querySelector(".media-dialog__frame");
   var titleEl = dialog.querySelector(".media-dialog__title");
-  var fallback = dialog.querySelector("[data-fallback]");
   var lastFocus = null;
 
   function open(trigger) {
@@ -31,7 +29,6 @@
     var title = trigger.getAttribute("data-video-title") || "Vidéo";
     lastFocus = trigger;
     titleEl.textContent = title;
-    fallback.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(id);
 
     var iframe = document.createElement("iframe");
     iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0&modestbranding=1";
