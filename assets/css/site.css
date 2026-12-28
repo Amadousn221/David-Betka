@@ -284,9 +284,9 @@ p  { max-width: var(--measure); text-wrap: pretty; }
 /* ---------- 3. Sélection de projets ---------- */
 
 .feature { position: relative; display: flex; flex-direction: column; }
-.feature__media { aspect-ratio: 1200 / 602; }
+.feature__media { aspect-ratio: 1200 / 602; order: -1; } /* image d'abord, texte dessous, comme les autres films */
 .feature__media img { object-position: 50% 75%; }
-.feature__caption { padding-bottom: 1.5rem; }
+.feature__caption { padding-top: 1rem; }
 .project-meta { font-size: var(--fs-small); font-weight: 700; color: var(--c-on-dark-2); margin-bottom: 0.5rem; }
 .feature .project-meta { color: var(--c-on-dark); }
 .feature__caption h3 { font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.5rem); margin-bottom: 0.75rem; }
@@ -466,6 +466,11 @@ p  { max-width: var(--measure); text-wrap: pretty; }
   .media-dialog { width: 100vw; height: 100dvh; max-height: none; margin: 0; border-radius: 0; }
   .media-dialog[open] { display: flex; flex-direction: column; }
   .media-dialog__frame { width: min(100%, (100dvh - 4rem) * 16 / 9); margin: auto; }
+}
+/* Mobile tenu droit : cadre plus haut (4/3), les côtés de l'image 16/9 sont rognés */
+@media (max-width: 700px) and (orientation: portrait) {
+  .media-dialog__frame { width: 100%; aspect-ratio: 4 / 3; overflow: hidden; display: flex; justify-content: center; }
+  .media-dialog__frame iframe { flex: none; width: auto; height: 100%; aspect-ratio: 16 / 9; }
 }
 body.has-dialog { overflow: hidden; }
 
@@ -791,3 +796,8 @@ body.has-dialog .wa-float{display:none}
 .footer-social svg[fill="none"] { fill: none; stroke: #fff; }
 .footer-social svg path { fill: #fff; }
 .footer-social svg[fill="none"] path { fill: none; }
+
+/* Parcours en liste (accueil) */
+.bio-list li { position: relative; padding-left: 1.25rem; max-width: var(--measure); }
+.bio-list li + li { margin-top: 0.625rem; }
+.bio-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 0.45rem; height: 0.45rem; background: var(--c-accent); }
