@@ -33,7 +33,7 @@
   <link rel="preload" href="assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/tokens.css">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261231">
+  <link rel="stylesheet" href="assets/css/site.css?v=20270101">
 
   <script type="application/ld+json">
   {
@@ -152,29 +152,28 @@
         <div class="section-head" data-reveal>
           <p class="surtitle"><svg class="surtitle__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Films</span></p>
           <h2 id="projets-title">Six films, du Combat à Notre Belle Planète</h2>
-          <p class="muted">Les six courts-métrages sont en ligne sur YouTube. Trois sont présentés ici, les trois autres se lisent plus bas. Chacun a sa fiche, avec sa durée et son générique : voir aussi <a class="text-link" href="videos/?type=film">tous les courts-métrages</a>. Les mois indiqués sont ceux de la mise en ligne.</p>
+          <p class="muted">Les six courts-métrages sont en ligne sur YouTube. Chacun a sa fiche, avec sa durée et son générique. Les mois indiqués sont ceux de la mise en ligne.</p>
         </div>
 
-        <article class="feature" data-reveal>
-          <div class="feature__caption">
-            <p class="project-meta film-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span class="visually-hidden">Durée : </span>7 min 49</span><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="visually-hidden">En ligne : </span>Juillet 2025</span></p>
-            <h3>Notre Belle Planète</h3>
-            <p>La lente destruction de la planète par nos propres actions.</p>
-            <div class="actions">
-              <a class="btn btn--primary" href="https://www.youtube.com/watch?v=D4GH_8ODH7Q" data-video-id="D4GH_8ODH7Q" data-video-title="Notre Belle Planète, film"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Lire le film</a>
-            </div>
-          </div>
-          <a class="play-trigger feature__media" href="https://www.youtube.com/watch?v=D4GH_8ODH7Q" data-video-id="D4GH_8ODH7Q" data-video-title="Notre Belle Planète, film"
+        <div class="minor-list">
+          <article class="minor" data-reveal>
+            <a class="play-trigger play-trigger--small minor__media minor__media--bas" href="https://www.youtube.com/watch?v=D4GH_8ODH7Q" data-video-id="D4GH_8ODH7Q" data-video-title="Notre Belle Planète, film"
              aria-label="Lire le film Notre Belle Planète">
             <img src="assets/images/yt-notre-belle-planete-1200.webp"
                  srcset="assets/images/yt-notre-belle-planete-640.webp 640w, assets/images/yt-notre-belle-planete-1200.webp 1200w"
-                 sizes="(min-width: 1232px) 1200px, 92vw" width="1200" height="675" loading="lazy"
+                 sizes="(min-width: 768px) 32vw, 92vw" width="1200" height="675" loading="lazy"
                  alt="Miniature du film Notre Belle Planète : le titre sur un paysage industriel, un masque à gaz au premier plan">
             <span class="play-trigger__badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></span>
           </a>
-        </article>
-
-        <div class="minor-list">
+            <div>
+              <p class="project-meta film-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span class="visually-hidden">Durée : </span>7 min 49</span><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="visually-hidden">En ligne : </span>Juillet 2025</span></p>
+              <h3>Notre Belle Planète</h3>
+              <p>La lente destruction de la planète par nos propres actions.</p>
+              <div class="actions">
+                <a class="btn btn--ghost" href="https://www.youtube.com/watch?v=D4GH_8ODH7Q" data-video-id="D4GH_8ODH7Q" data-video-title="Notre Belle Planète, film"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Lire le film</a>
+              </div>
+            </div>
+          </article>
           <article class="minor" data-reveal>
             <a class="play-trigger play-trigger--small minor__media" href="https://www.youtube.com/watch?v=-aZNqslfGYc" data-video-id="-aZNqslfGYc" data-video-title="Le Combat, court-métrage"
                aria-label="Lire le court-métrage Le Combat">
@@ -212,23 +211,7 @@
           </article>
         </div>
 
-        <div class="film-rows" data-reveal>
-          <h3 class="film-rows__title">Les trois autres films</h3>
-          <ul class="media-rows">
-            <li>
-              <div><p class="row-title">L’Amour au bout du monde</p><p class="row-meta film-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span class="visually-hidden">Durée : </span>18 min</span><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="visually-hidden">En ligne : </span>Décembre 2021</span></p><p class="row-desc">Didier tente sa chance au Sénégal.</p></div>
-              <a class="btn btn--ghost" href="https://www.youtube.com/watch?v=NOPgJHkZ088" data-video-id="NOPgJHkZ088" data-video-title="L’Amour au bout du monde, court-métrage" aria-label="Lire : L’Amour au bout du monde, court-métrage"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Lire</a>
-            </li>
-            <li>
-              <div><p class="row-title">Les Enfants de la rue</p><p class="row-meta film-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span class="visually-hidden">Durée : </span>17 min 52</span></p><p class="row-desc">Ismaël et Adama, prêts à tout pour s’en sortir.</p></div>
-              <a class="btn btn--ghost" href="https://www.youtube.com/watch?v=-JbMxf11SmU" data-video-id="-JbMxf11SmU" data-video-title="Les Enfants de la rue, court-métrage" aria-label="Lire : Les Enfants de la rue, court-métrage"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Lire</a>
-            </li>
-            <li>
-              <div><p class="row-title">Baba</p><p class="row-meta film-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span class="visually-hidden">Durée : </span>3 min 01</span><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="visually-hidden">En ligne : </span>Novembre 2024</span></p><p class="row-desc">Youssef cherche ses racines. Tourné en dialecte tunisien.</p></div>
-              <a class="btn btn--ghost" href="https://www.youtube.com/watch?v=GMIK70pNGIw" data-video-id="GMIK70pNGIw" data-video-title="Baba, court-métrage" aria-label="Lire : Baba, court-métrage"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Lire</a>
-            </li>
-          </ul>
-        </div>
+        <p class="films-more"><a class="btn btn--ghost" href="videos/">Voir plus<span class="visually-hidden"> de vidéos</span></a></p>
       </div>
     </section>
 

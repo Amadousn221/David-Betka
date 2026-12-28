@@ -812,3 +812,8 @@ body.has-dialog .wa-float{display:none}
 .film-meta > span { display: inline-flex; align-items: center; gap: 0.4rem; }
 .film-meta svg { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 @media (min-width: 768px) { .feature__caption .film-meta { justify-content: center; } }
+
+/* Accueil : trois films sur une ligne, puis « Voir plus » */
+@media (min-width: 768px) { .minor-list { grid-template-columns: repeat(3, 1fr); } }
+.minor__media--bas img { object-position: 50% 75%; }
+.films-more { max-width: none; text-align: center; margin-top: clamp(1.5rem, 3vw, 2.5rem); }
