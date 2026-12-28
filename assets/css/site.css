@@ -308,7 +308,8 @@ p  { max-width: var(--measure); text-wrap: pretty; }
 
 .minor-list { margin-top: clamp(1.25rem, 3vw, 2.5rem); display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); }
 .minor { display: grid; gap: 1rem; align-content: start; }
-.minor__media { aspect-ratio: 800 / 401; }
+.minor__media { aspect-ratio: 3 / 2; }
+.minor__media img { width: 100%; height: 100%; object-fit: cover; }
 .minor h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
 .minor p:not(.project-meta) { color: var(--c-on-dark-2); }
 .minor .actions { margin-top: 1rem; }
@@ -815,5 +816,5 @@ body.has-dialog .wa-float{display:none}
 
 /* Accueil : trois films sur une ligne, puis « Voir plus » */
 @media (min-width: 768px) { .minor-list { grid-template-columns: repeat(3, 1fr); } }
-.minor__media--bas img { object-position: 50% 75%; }
+.minor__media--bas img { object-position: 30% 75%; }
 .films-more { max-width: none; text-align: center; margin-top: clamp(1.5rem, 3vw, 2.5rem); }
