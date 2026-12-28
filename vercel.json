@@ -4,6 +4,16 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/video/",
+      "destination": "/videos/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us-2/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
       "source": "/video-category/court-metrage/",
       "destination": "/videos/?type=film",
       "permanent": true
