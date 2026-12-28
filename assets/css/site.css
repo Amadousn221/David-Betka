@@ -461,16 +461,20 @@ p  { max-width: var(--measure); text-wrap: pretty; }
 .media-dialog__frame { aspect-ratio: 16 / 9; background: #000; }
 .media-dialog__frame iframe { display: block; width: 100%; height: 100%; border: 0; }
 .media-dialog__close svg { width: 1.25rem; height: 1.25rem; }
-/* Mobile : lecteur plein écran, vidéo sur toute la largeur (ou toute la hauteur en paysage) */
+/* Mobile : « Lire » ouvre la vidéo entière en plein écran, à l'horizontale */
 @media (max-width: 700px), (max-height: 500px) {
-  .media-dialog { width: 100vw; height: 100dvh; max-height: none; margin: 0; border-radius: 0; }
-  .media-dialog[open] { display: flex; flex-direction: column; }
-  .media-dialog__frame { width: min(100%, (100dvh - 4rem) * 16 / 9); margin: auto; }
+  .media-dialog { width: 100dvw; height: 100dvh; max-height: none; margin: 0; border-radius: 0; background: #000; }
+  .media-dialog[open] { display: flex; align-items: center; justify-content: center; }
+  .media-dialog__bar { position: absolute; top: 0.5rem; right: max(0.5rem, env(safe-area-inset-right)); z-index: 1; padding: 0; border: 0; }
+  .media-dialog__title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .media-dialog__close { background: rgba(0, 0, 0, 0.65); }
+  .media-dialog__frame { width: min(100dvw, 100dvh * 16 / 9); }
 }
-/* Mobile tenu droit : cadre plus haut (4/3), les côtés de l'image 16/9 sont rognés */
+/* Téléphone tenu droit : le lecteur pivote d'un quart de tour */
 @media (max-width: 700px) and (orientation: portrait) {
-  .media-dialog__frame { width: 100%; aspect-ratio: 4 / 3; overflow: hidden; display: flex; justify-content: center; }
-  .media-dialog__frame iframe { flex: none; width: auto; height: 100%; aspect-ratio: 16 / 9; }
+  .media-dialog { position: fixed; inset: auto; top: 50%; left: 50%; width: 100dvh; max-width: none; height: 100dvw; transform: translate(-50%, -50%) rotate(90deg); }
+  .media-dialog__bar { right: max(0.5rem, env(safe-area-inset-bottom)); }
+  .media-dialog__frame { width: min(100dvh - 7rem, 100dvw * 16 / 9); } /* marge : la croix ne couvre pas les boutons de la vidéo */
 }
 body.has-dialog { overflow: hidden; }
 
@@ -801,3 +805,10 @@ body.has-dialog .wa-float{display:none}
 .bio-list li { position: relative; padding-left: 1.25rem; max-width: var(--measure); }
 .bio-list li + li { margin-top: 0.625rem; }
 .bio-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 0.45rem; height: 0.45rem; background: var(--c-accent); }
+
+/* Durée et mise en ligne des films, avec icônes */
+.film-meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.feature__caption .film-meta { max-width: none; }
+.film-meta > span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.film-meta svg { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@media (min-width: 768px) { .feature__caption .film-meta { justify-content: center; } }
